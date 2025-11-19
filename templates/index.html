@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+        }
+        input, select, button {
+            padding: 8px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Simple Calculator</h2>
+
+<form method="POST">
+    <input name="num1" type="number" step="any" placeholder="Number 1" required>
+    <input name="num2" type="number" step="any" placeholder="Number 2" required>
+
+    <select name="operation">
+        <option value="add">+</option>
+        <option value="subtract">−</option>
+        <option value="multiply">×</option>
+        <option value="divide">÷</option>
+    </select>
+
+    <button type="submit">Calculate</button>
+</form>
+
+{% if result is not none %}
+    <h3>Result: {{ result }}</h3>
+{% endif %}
+
+</body>
+</html>
